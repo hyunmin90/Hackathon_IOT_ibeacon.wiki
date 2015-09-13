@@ -7,7 +7,7 @@
 >When user has approached the tourist attraction, beacon info will be detected from app and attraction information will be pulled from server and pushed to the app with notification that user have arrived at the spot
 
 
-
+![](https://farm1.staticflickr.com/599/21364787896_6494249eb6_m_d.jpg)
 ![](https://farm1.staticflickr.com/631/20769927273_1a2a1497c4_o_d.png)
 >Search for tourist attractions or get recommendations
 
