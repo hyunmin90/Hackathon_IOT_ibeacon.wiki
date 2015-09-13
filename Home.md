@@ -1,7 +1,6 @@
 ##Welcome to the Btour app wiki!##
 
-
-![User's tourist card. When user added tourist attractions through recommendation or search, attraction spot cards will be added ]￼![](https://farm1.staticflickr.com/652/20768318214_789714ef1b_o_d.png)
+![](https://farm1.staticflickr.com/652/20768318214_789714ef1b_o_d.png)
 >User's tourist card. When user added tourist attractions through recommendation or search, attraction spot cards will be added
 
 ![](https://farm1.staticflickr.com/754/21399373221_cf61223918_o_d.png)
