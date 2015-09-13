@@ -12,5 +12,5 @@
 ![](https://farm1.staticflickr.com/631/20769927273_1a2a1497c4_o_d.png)
 >Search for tourist attractions or get recommendations
 
-![](https://www.flickr.com/photos/33597632@N07/20769927273/sizes/l/)
+![](https://farm1.staticflickr.com/740/21399373021_029608bde0_z_d.jpg)
 >Recommendation of tourist attractions
